@@ -6,6 +6,6 @@ Features
 
 * 10 sectors with different scenery
 * Ship stages (evolve over time)
-* Rewards depend on sector performance (experimental stage)
+* [[Rewards|Rewards]] depend on sector performance (experimental stage)
 * Enemy ships with various behaviors
 * Boss battles
