@@ -1,0 +1,1 @@
+A type of video game in which the player encounters and fights waves of enemies.
