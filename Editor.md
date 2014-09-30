@@ -7,6 +7,14 @@
 
 # Editing workflow
 
+## Creating a new level object template
+_to be described_
+
+## Creating a new level
+_to be described_
+
+## Updating an existing level
+_to be described_
 ## Editing a collision hull
 - everything starts with displaying the sprite we wish to create a collision for
 - double click anywhere in the display area, adds a collision circle with a predefined size and selects it
@@ -23,5 +31,7 @@
 - play/stop/reset buttons
 - a list of frames shown in a list on the right
 - the animation must also be visible, playing in the center of the dialog
+
+_to be described_
 
 
