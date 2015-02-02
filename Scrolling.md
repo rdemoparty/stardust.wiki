@@ -1,0 +1,3 @@
+Forward movement of the ship (player) through space is simulated by scrolling the layers (from a top to bottom motion) at a preset speed. The speed of the scrolling is constant throughout the level, with some exceptions. During special events, the scrolling stops altogether (for example when encountering a boss ship). The stopping and resuming of the scrolling should be done in a smooth, progressive fashion, not abruptly.
+
+The layers may have different speeds, but starting/stopping the scrolling should not affect them separately (they will stop and resume in sync). [to be discussed]
